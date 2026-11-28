@@ -502,6 +502,10 @@ f:SetScript("OnEvent", function(self, event, ...)
 	elseif event == "UNIT_SPELLCAST_START" then -- PTR
 		local unitTarget, castGUID, spellId = ...
 
+		if issecretvalue(spellId) then
+			return
+		end
+
 		_checkForNewSpell(spellId)
 	end
 end)
