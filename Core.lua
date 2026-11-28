@@ -234,6 +234,13 @@ elseif WOW_PROJECT_ID == WOW_PROJECT_CATACLYSM_CLASSIC then -- 14
 	numMaxPortals = 8
 elseif WOW_PROJECT_ID == WOW_PROJECT_MISTS_CLASSIC then -- 19
 	numMaxPortals = 9
+elseif WOW_PROJECT_ID == WOW_PROJECT_CAMELOT then -- 18
+	--[[
+		Alliance:
+		1297659 - Teleport: Dalaran (Requires level 50)
+		-- This cannot be learned yet?
+	]]
+	numMaxPortals = 5
 end
 
 local f = CreateFrame("Frame", "PortalButtonsLiteFrame", UIParent, "BackdropTemplate")
