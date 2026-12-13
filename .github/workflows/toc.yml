@@ -21,8 +21,8 @@ jobs:
             wrath
             tbc
             vanilla
-          beta: true
-          ptr: true
+          beta: false
+          ptr: false
 
       - name: Create pull request
         uses: peter-evans/create-pull-request@v8
